@@ -1,0 +1,8 @@
+services:
+  api:
+    image: python:3.13-slim
+    environment:
+      - APP_ENV=${APP_ENV:-development}
+      - PORT=${PORT:-8000}
+      - DATABASE_URL=${DATABASE_URL}
+      - JWT_SECRET=${JWT_SECRET}
